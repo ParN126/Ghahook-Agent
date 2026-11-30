@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ghahook",
+  "version": "0.1.0",
+  "description": "Discover and call tools exposed by Grasshopper components in Rhino.",
+  "extensions": {
+    "com.openai": {
+      "interface": { "displayName": "Ghahook" }
+    }
+  }
+}

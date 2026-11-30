@@ -1,0 +1,14 @@
+{
+  "name": "ghahook-local",
+  "interface": {
+    "displayName": "Ghahook Local"
+  },
+  "plugins": [
+    {
+      "name": "ghahook",
+      "source": { "source": "local", "path": "./plugins/ghahook" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Development"
+    }
+  ]
+}
