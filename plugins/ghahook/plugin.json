@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ghahook",
-  "version": "0.1.0",
-  "description": "Discover and call tools exposed by Grasshopper components in Rhino.",
+  "version": "0.1.1",
+  "description": "Find Ghahook MCP integration points in Grasshopper projects and call exposed tools in Rhino.",
   "extensions": {
     "com.openai": {
       "interface": { "displayName": "Ghahook" }
