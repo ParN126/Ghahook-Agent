@@ -16,4 +16,3 @@ description: Discover and invoke C# tools exposed by a Grasshopper plugin throug
 2. Open Grasshopper and place an unlocked **Ghahook Example** component from **Ghahook → Demo** on the active canvas. It needs no wiring.
 3. Open a new Local chat with the Ghahook plugin enabled. Use the bridge port shared by Rhino and Codex, which defaults to `47831`.
 4. Refresh the MCP tool list and find the full instance-specific name starting with `sample_scale.`. Invoke it with `{"values":[1,3]}` and check that the result is `[2,6]`. If the tool is missing, check the active canvas and query the bridge's `/tools` endpoint as described above.
-
