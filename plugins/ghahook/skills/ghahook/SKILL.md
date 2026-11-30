@@ -10,6 +10,8 @@ description: Discover and invoke C# tools exposed by a Grasshopper plugin throug
 3. Use the Ghahook MCP server registered by the installed Codex plugin in a Local chat. The server runs on the same host as the bridge.
 4. Fetch the current MCP tool list. Use the full name returned by discovery, including any instance suffix, and send named arguments matching the schema. Refresh discovery after changing the Grasshopper canvas or after an inactive-tool error. A timeout can leave an invocation running. Check the outcome before retrying a call that changes state.
 
+Rhino 7 on Windows requires a net48 build of the consuming plugin with Ghahook 0.3.0 or later and its NuGet runtime dependencies. The standalone MCP server runs under .NET 8.
+
 ## Example usage
 
 1. Load `Ghahook.Example.gha` with its companion DLLs in Rhino 8 running in modern .NET mode. For a local Windows Debug build, the repository output is `examples/Ghahook.Example/bin/Debug/net7.0-windows/`. If Rhino was launched from Visual Studio and already loads that build, use that session. For a manual installation, copy the plugin and its dependencies together into the Grasshopper Libraries folder and restart Rhino.
