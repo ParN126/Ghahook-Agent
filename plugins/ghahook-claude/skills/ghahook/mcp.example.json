@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ghahook": {
+      "command": "dotnet",
+      "args": ["C:/Ghahook-Agent/plugins/ghahook/server/Ghahook.Server.dll"],
+      "env": { "GHAHOOK_PORT": "47831" }
+    }
+  }
+}

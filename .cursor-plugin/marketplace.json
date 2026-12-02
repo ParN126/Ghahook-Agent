@@ -1,0 +1,7 @@
+{
+  "name": "ghahook",
+  "owner": { "name": "ParN126" },
+  "plugins": [
+    { "name": "ghahook", "source": "./plugins/ghahook-cursor" }
+  ]
+}

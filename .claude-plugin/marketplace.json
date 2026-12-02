@@ -1,0 +1,8 @@
+{
+  "name": "ghahook",
+  "owner": { "name": "ParN126" },
+  "metadata": { "description": "Ghahook tools and skills for Grasshopper in Rhino" },
+  "plugins": [
+    { "name": "ghahook", "source": "./plugins/ghahook-claude" }
+  ]
+}

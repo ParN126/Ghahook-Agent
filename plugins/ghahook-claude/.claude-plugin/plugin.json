@@ -1,0 +1,7 @@
+{
+  "name": "ghahook",
+  "version": "0.1.1",
+  "description": "Find Ghahook MCP integration points in Grasshopper projects and call exposed tools in Rhino.",
+  "author": { "name": "ParN126" },
+  "license": "MIT"
+}
