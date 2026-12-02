@@ -6,7 +6,12 @@
   "plugins": [
     {
       "name": "ghahook",
-      "source": { "source": "github", "path": "./plugins/ghahook" },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ParN126/Ghahook-Codex.git",
+        "path": "./plugins/ghahook",
+        "ref": "main"
+      },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Development"
     }
